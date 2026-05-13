@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Lunch",
+        "amount": 250,
+        "category": "Food"
+    },
+    {
+        "title": "Bus Fare",
+        "amount": 100,
+        "category": "Travel"
+    },
+    {
+        "title": "Coffee",
+        "amount": 80,
+        "category": "Food"
+    },
+    {
+        "title": "Mobile Recharge",
+        "amount": 500,
+        "category": "Bills"
+    },
+    {
+        "title": "Snacks",
+        "amount": 150,
+        "category": "Food"
+    },
+    {
+        "title": "Electricity Bill",
+        "amount": 1200,
+        "category": "Bills"
+    },
+    {
+        "title": "Taxi",
+        "amount": 300,
+        "category": "Travel"
+    },
+    {
+        "title": "Outing",
+        "amount": 2200.0,
+        "category": "Travel"
+    }
+]
