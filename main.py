@@ -8,7 +8,8 @@ while True:
     print("1. Add Expense")
     print("2. View Expenses")
     print("3. Total Expenses")
-    print("4. Exit")
+    print("4. Category-wise Total")
+    print("5. Exit")
 
     choice = input("Enter choice: ")
 
@@ -24,6 +25,9 @@ while True:
             tracker.total_expenses()
 
         case "4":
+            tracker.category_wise_total()
+
+        case "5":
             print("\nExiting... Goodbye!")
             break
 

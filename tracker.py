@@ -63,3 +63,22 @@ class ExpenseTracker:
 
         print("\n===== TOTAL EXPENSE =====")
         print(f"Total Spending: Rs.{total}")
+
+    def category_wise_total(self):
+
+        category_totals = {}
+
+        for expense in self.expenses:
+
+            category = expense["category"]
+            amount = expense["amount"]
+
+            if category in category_totals:
+                category_totals[category] += amount
+            else:
+                category_totals[category] = amount
+
+        print("\n===== CATEGORY TOTAL =====")
+
+        for category, total in category_totals.items():
+            print(category, ":", total)
